@@ -1,4 +1,3 @@
-# DriveTRACE
 _**Traffic Replication And Control Environment**_
 
 DriveTRACE is a simulation which uses video footage from local roads at different times and days to replicate the traffic in a
